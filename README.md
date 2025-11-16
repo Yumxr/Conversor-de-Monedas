@@ -33,9 +33,3 @@ HttpClient - Para realizar peticiones HTTP
 Gson 2.10.1 - Para parsear JSON
 ExchangeRate-API - API de tasas de cambio
 
-📦 Requisitos Previos
-
-JDK 17 o superior
-IntelliJ IDEA (recomendado)
-Conexión a Internet
-API Key de ExchangeRate-API
